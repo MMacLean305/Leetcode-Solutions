@@ -12,15 +12,15 @@ explanations, complexity analysis, and implementation notes.
 | Difficulty | Problems Solved |
 |------------|----------------:|
 | Easy       | 99              |
-| Medium     | 25              |
+| Medium     | 29              |
 | Hard       | 2               |
-| **Total**  | **126**         |
+| **Total**  | **130**         |
 
 ## Languages
 
 | Language   | Problems Solved |
 |------------|----------------:|
-| C++        | 116             |
+| C++        | 120             |
 | MySQL      | 9               |
 | JavaScript | 1               |
 
