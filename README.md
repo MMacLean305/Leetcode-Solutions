@@ -11,16 +11,16 @@ explanations, complexity analysis, and implementation notes.
 
 | Difficulty | Problems Solved |
 |------------|----------------:|
-| Easy       | 99              |
-| Medium     | 29              |
+| Easy       | 102             |
+| Medium     | 33              |
 | Hard       | 2               |
-| **Total**  | **130**         |
+| **Total**  | **137**         |
 
 ## Languages
 
 | Language   | Problems Solved |
 |------------|----------------:|
-| C++        | 120             |
+| C++        | 127             |
 | MySQL      | 9               |
 | JavaScript | 1               |
 
